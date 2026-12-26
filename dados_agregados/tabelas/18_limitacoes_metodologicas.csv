@@ -1,0 +1,13 @@
+﻿dimensao,situacao,observacao
+Escopo da pesquisa,DELIMITADO,Ensino Fundamental e Medio; nao abrange integralmente a Educacao Basica.
+Serie historica do estoque,LIMITACAO_TEMPORAL,Nove observacoes anuais; backtesting de curto prazo nao valida horizontes de 10 a 15 anos.
+RAIS,CONTEXTO_DESCRITIVO,Vinculos nao equivalem a professores distintos.
+Contratos RAIS,CONFIRMACAO_DOCUMENTAL_PARCIAL,"Codigos 95, 96 e 97 representam contratos por prazo determinado do poder publico; conferencia integral do dicionario 2024 pendente."
+CBO,SENSIBILIDADE_EXAMINADA,"Recorte ocupacional delimitado, nao exaustivo; comparacao com e sem familia 3312."
+Reposicao docente,CENARIOS_HIPOTETICOS,Taxas de saida e entradas constantes nao constituem estimativas individuais.
+Formacao docente,COMPARABILIDADE_PENDENTE,Concluintes nao equivalem a ingressos docentes; sem atribuicao automatica a etapas.
+AFD,RESSALVA_METODOLOGICA,Fundamental corresponde aos anos finais; regimes metodologicos preservados.
+Ensino Medio 2025,RESSALVA_DE_COMPARABILIDADE,Mudanca expressiva na serie de matriculas; sensibilidade examinada com duas ancoras.
+Necessidade docente,CONDICIONAL_NAO_NORMATIVA,"Razao matriculas/docente nao mede necessidade por disciplina, escola, jornada ou tamanho de turma."
+Incerteza,ANALISE_DETERMINISTICA,Frequencias entre cenarios nao sao probabilidades; amplitudes nao sao intervalos de confianca.
+Conclusoes nacionais,UNIDADES_SEPARADAS,Somas de contagens estaduais nao equivalem ao total de docentes nacionais distintos.
