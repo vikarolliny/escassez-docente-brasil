@@ -92,5 +92,5 @@ Esses resultados são condicionais às hipóteses adotadas. A razão matrículas
 
 ## Autoria e fontes
 
-Pesquisa desenvolvida por Vitória, com elaboração própria dos resultados e das visualizações a partir dos dados das instituições indicadas. Consulte os respectivos órgãos para as condições de uso e a documentação original dos dados. A malha territorial histórica utilizada nos mapas da pesquisa foi obtida via API do IBGE; ano da edição não declarado no arquivo original.
+Pesquisa desenvolvida com elaboração própria dos resultados e das visualizações a partir dos dados das instituições indicadas. Consulte os respectivos órgãos para as condições de uso e a documentação original dos dados. A malha territorial histórica utilizada nos mapas da pesquisa foi obtida via API do IBGE; ano da edição não declarado no arquivo original.
 
